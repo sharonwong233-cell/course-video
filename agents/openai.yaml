@@ -1,4 +1,4 @@
 interface:
   display_name: "按课表剪辑课程视频"
-  short_description: "读取课表和原视频，匹配并剪成定长课时，按课表命名交付到指定文件夹并清理过程文件"
+  short_description: "按课表搜索视频，在对话中选择课时后下载，或将已有素材匹配拼接成45分钟课程"
   default_prompt: "使用 $course-video，按我上传的课表和提供的素材目录制作课程视频，保存到我指定的位置。"
